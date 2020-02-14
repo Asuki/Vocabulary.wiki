@@ -10,10 +10,11 @@ Features:
 - Adding lessons to books (v1.0)
 - Adding words to lessons (v1.0)
 - Menu (v1.1)
+- Word list by language (V 1.1)
 
 Menu items:
 - Books (v1.1)
-- Languages (v1.1)
+- Words of languages (v1.1)
 
 
 
