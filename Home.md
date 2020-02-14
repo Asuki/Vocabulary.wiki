@@ -13,4 +13,5 @@ Features:
 
 Menu items:
 - Books (v1.1)
+- Languages (v1.1)
 
