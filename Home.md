@@ -2,11 +2,15 @@ Welcome to the Vocabulary wiki!
 
 This program created to handle and save word of book and learn and repeat them.
 
-Version: 1.0
+Version: 1.1
 
 Features:
 - Adding books (v1.0)
 - Editing data of books (v1.0)
 - Adding lessons to books (v1.0)
 - Adding words to lessons (v1.0)
+- Menu (v1.1)
+
+Menu items:
+- Books (v1.1)
 
