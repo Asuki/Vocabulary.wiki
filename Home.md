@@ -13,7 +13,7 @@ Features:
 - Word list by language (V1.1)
 - Editing and deleting words from word list in lessons(V1.1)
 
-Menu items:
+Menu items from 1.1 version:
 - Books (v1.1)
 - Words of languages (v1.1)
 
