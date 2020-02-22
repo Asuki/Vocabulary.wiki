@@ -1,6 +1,6 @@
 Welcome to the Vocabulary wiki!
 
-This program created to handle and save word of book and learn and repeat them.
+This program created to handle and save word of book and learn them.
 
 Version: 1.1
 
