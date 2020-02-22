@@ -12,10 +12,11 @@ Features:
 - Word list by language (V1.1)
 - Editing and deleting words from word list in lessons(V1.1)
 - Editing lesson in lesson list (v 1.3)
+- 
 
 Menu items from 1.1 version:
 - Books (v1.1)
-- Words of languages (v1.1)
+- Words of languages (v1.1): List words by language and reads (v 1.4) them by phone
 
 
 
